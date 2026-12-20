@@ -1,0 +1,12 @@
+.venv/
+venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+.env
+.env.*
+at15/tests/config.toml
+allure-results/
+allure-report/

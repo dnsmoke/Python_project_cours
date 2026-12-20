@@ -1,0 +1,15 @@
+[GENERAL]
+BROWSER = 'chrome'
+DO_NOT_RESTART = true
+SOFT_RESTART = false
+ELEMENT_OUTPUT_LOG = 'user_friendly'
+HIGHLIGHT_ACTION = true
+
+
+[CUSTOM]
+SBIS_SITE = ""
+SITE_PLANS = ""
+SBIS_TITLE = ""
+USER_LOGIN = ""
+USER_PASSWORD = ""
+TARGET_USER = ""
