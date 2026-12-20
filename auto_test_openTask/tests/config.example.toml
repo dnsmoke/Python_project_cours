@@ -1,0 +1,11 @@
+[GENERAL]
+BROWSER = 'chrome'
+DO_NOT_RESTART = true
+SOFT_RESTART = false
+ELEMENT_OUTPUT_LOG = 'user_friendly'
+HIGHLIGHT_ACTION = true
+
+[CUSTOM]
+SITE_ROOT = 'https://fix-online.saby.ru/'
+USER_LOGIN = ''
+USER_PASSWORD = ''
